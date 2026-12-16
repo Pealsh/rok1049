@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1049王国 データ</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>1049王国 データ</h1>
+    <p class="muted">公式の RoK Toolkit（ベータ版）から取得。<span id="asof"></span></p>
+    <p id="lead" class="lead"></p>
+  </header>
+
+  <section>
+    <h2>王国の全体</h2>
+    <p class="muted">戦力上位1200人の合計。小さい字は前回の更新からの増え方です。</p>
+    <div class="cards" id="kingdom-cards"></div>
+    <div class="two">
+      <div class="card"><h3>兵士の段階別 撃破数（累計）</h3><div id="tiers"></div></div>
+      <div class="card"><h3>公式の王国評価（S・A・B・C・D）</h3><div class="grades" id="grades"></div>
+        <p class="muted">公式ツールで戦力上位300の王国はほぼ S〜A。</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>メンバー</h2>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="tab-week">直近1週間</button>
+      <button role="tab" data-tab="tab-period">直近2週間</button>
+      <button role="tab" data-tab="tab-power">いまの戦力</button>
+      <button role="tab" data-tab="tab-rally">集結ランキング</button>
+    </div>
+    <div class="panel" id="tab-week" role="tabpanel"><p class="muted">読み込み中…</p></div>
+    <div class="panel" id="tab-period" role="tabpanel" hidden></div>
+    <div class="panel" id="tab-power" role="tabpanel" hidden></div>
+    <div class="panel" id="tab-rally" role="tabpanel" hidden></div>
+  </section>
+
+  <details>
+    <summary>数字の見方</summary>
+    <ul>
+      <li>撃破ポイント = T1撃破×0.2 + T2×2 + T3×4 + T4×10 + T5×20。</li>
+      <li>戦死は、その期間に戦死した兵士の数。同盟支援は、同盟の仲間を助けた回数。</li>
+      <li>「動いた人数」は、撃破・採集・同盟支援のどれかが1以上の人の数。</li>
+      <li>1億 = 100,000,000、1万 = 10,000。表の見出しを押すと並べ替え、数字にマウスを乗せると元の数字。</li>
+      <li>公式ツールはベータ版で、一部の数字が欠けたり不正確なことがあります。</li>
+    </ul>
+  </details>
+</main>
+</body>
+</html>
