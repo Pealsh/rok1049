@@ -43,3 +43,4 @@ th.l,td.l{text-align:left}td.zero{color:var(--muted)}
 details summary{cursor:pointer;color:var(--muted);font-size:.9rem}
 details ul{color:var(--muted);font-size:.85rem;padding-left:1.2em}
 .bars.nork li{grid-template-columns:minmax(0,9em) 1fr auto}
+[hidden]{display:none!important}
